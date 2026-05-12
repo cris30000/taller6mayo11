@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+/* Contenedor general */
+.container {
+  width: 80%;
+  margin: 30px auto;
+}
+
+/* Título */
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* CARD PRODUCTO */
+.producto {
+  background: white;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.producto:hover {
+  transform: scale(1.01);
+}
+
+/* NOMBRE PRODUCTO */
+.producto-nombre {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* BOTONES */
+.btn {
+  padding: 6px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* EDITAR */
+.btn-editar {
+  background: #3498db;
+  color: white;
+}
+
+.btn-editar:hover {
+  background: #2980b9;
+}
+
+/* ELIMINAR */
+.btn-eliminar {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background: #c0392b;
+}
+
+/* LOGIN */
+.login {
+  width: 300px;
+  margin: 80px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.login button {
+  width: 100%;
+  padding: 10px;
+  background: #2ecc71;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.login button:hover {
+  background: #27ae60;
+}
